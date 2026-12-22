@@ -1,6 +1,6 @@
 # PS1 Link case (YD-ESP32-S3 / "YD-ESP32-23 2022-V1.3") - runs INSIDE Blender (1 unit = 1 mm).
 # The board, every clearance, the rails and the snap latch are those of the SC64 Link case
-# (github.com/99retro/sc64-link, case/), which was printed and fitted; what changes is the lid's face.
+# (github.com/hudsonbrendon/sc64-link, case/), which was printed and fitted; what changes is the lid's face.
 #   VARIANT = "card"   a PlayStation memory card: a label with the whole logo, the arrow, the grip
 #             "pad"    the pad's four buttons where the pad has them, as four caps with their symbols
 #             "mark"   the logo's chain of four symbols alone, in a label

@@ -35,4 +35,4 @@ From a terminal:
 A game marked NOT DONE was left exactly as it was; the line says why.
 After you update PS1 Link, patch again to bring the games up to date.
 
-Everything else: https://99retro.github.io/ps1-link/
+Everything else: https://hudsonbrendon.github.io/ps1-link/

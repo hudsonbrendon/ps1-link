@@ -5,7 +5,7 @@ firmware's; each entry also says which card firmware and which agent go with it.
 experimental: each entry ends with what was and was not tried on hardware.
 
 Releases, with the files built from the tagged sources:
-https://github.com/99retro/ps1-link/releases
+https://github.com/hudsonbrendon/ps1-link/releases
 
 ## 0.16.0 - 2026-12-12
 

@@ -6,7 +6,7 @@ RetroAchievements on a real PlayStation, with the unlock drawn over the game: an
 USB port of a memory card that runs [sd2psXtd](https://github.com/sd2psXtd/firmware), in a console
 that loads its games from a [PicoStation](https://github.com/paulocode/picostation). No soldering,
 and the PicoStation keeps its firmware. The PlayStation sibling of
-[SC64 Link](https://github.com/99retro/sc64-link).
+[SC64 Link](https://github.com/hudsonbrendon/sc64-link).
 
 ```
 PlayStation <-memory card slot-> card (sd2psXtd + relay) <-USB-> ESP32-S3 <-Wi-Fi-> LAN (browser, MQTT)
@@ -14,7 +14,7 @@ PlayStation <-memory card slot-> card (sd2psXtd + relay) <-USB-> ESP32-S3 <-Wi-F
 
 ![The unlock balloon as the console draws it](docs/img/tv-unlock-box.png)
 
-Project page, with the installers: <https://99retro.github.io/ps1-link/>
+Project page, with the installers: <https://hudsonbrendon.github.io/ps1-link/>
 
 ## How it works
 
@@ -52,7 +52,7 @@ memory card. So:
 
 ## Build one
 
-The [project page](https://99retro.github.io/ps1-link/#build) does all of this from a browser. In
+The [project page](https://hudsonbrendon.github.io/ps1-link/#build) does all of this from a browser. In
 short:
 
 | Part | What |
@@ -80,8 +80,8 @@ short:
 ![Three cases: a memory card, the pad's four buttons, the logo's chain](docs/case/render-all.webp)
 
 Three lids on one base, for the board without pin headers: `docs/case/base.stl` and
-`lid-card.stl`, `lid-pad.stl` or `lid-mark.stl` (the [page](https://99retro.github.io/ps1-link/#case)
-has the buttons). It is the [SC64 Link case](https://github.com/99retro/sc64-link/tree/main/case),
+`lid-card.stl`, `lid-pad.stl` or `lid-mark.stl` (the [page](https://hudsonbrendon.github.io/ps1-link/#case)
+has the buttons). It is the [SC64 Link case](https://github.com/hudsonbrendon/sc64-link/tree/main/case),
 printed and fitted, with a PlayStation face; these three lids have not been printed yet.
 [`case/`](case/) says how to print them, in one colour or several, and how they are made.
 
@@ -177,7 +177,7 @@ PS1 Link is experimental and young.
 
 Everything the page hands out is built from here: `tools/release.sh` (PlatformIO and Docker).
 
-**Releases.** Each version is a [release](https://github.com/99retro/ps1-link/releases) with its
+**Releases.** Each version is a [release](https://github.com/hudsonbrendon/ps1-link/releases) with its
 files, built on GitHub from the tagged sources: a tag `vX.Y.Z` runs `.github/workflows/release.yml`,
 which runs `tools/release.sh`, names the files with `tools/dist.py` and takes the release's text
 from that version's part of [`CHANGELOG.md`](CHANGELOG.md). Every push runs the checks and the

@@ -13,7 +13,7 @@
 <meta property="og:title" content="PS1 Link">
 <meta property="og:description" content="An ESP32-S3 on a memory card's USB port: RetroAchievements on a real PlayStation, with the unlock drawn over the game.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://99retro.github.io/ps1-link/img/web-conquistas-600.webp">
+<meta property="og:image" content="https://hudsonbrendon.github.io/ps1-link/img/web-conquistas-600.webp">
 <link rel="icon" href="icon.png" type="image/png">
 <script>
 // The language: ?lang=, else the one chosen here before, else the browser's, else English.
@@ -243,7 +243,7 @@ footer.panel .pad{margin-top:16px}
       <li data-by="USB" class="me ic-link"><span data-i="chain_link">PS1 Link<small>ESP32-S3</small></span></li>
       <li class="ic-phone" data-by="Wi-Fi"><span data-i="chain_lan">Phone, computer, home automation<small>browser, MQTT</small></span></li>
     </ul>
-    <p data-i="chain_p">The memory card is the only thing a PlayStation lets talk back while a game runs, so it is the wire: the game's memory goes out through the card's slot, and the balloon comes in the same way. The Link is the card's USB host, so no computer stays attached. It is the PlayStation sibling of <a href="https://99retro.github.io/sc64-link/">SC64 Link</a>.</p>
+    <p data-i="chain_p">The memory card is the only thing a PlayStation lets talk back while a game runs, so it is the wire: the game's memory goes out through the card's slot, and the balloon comes in the same way. The Link is the card's USB host, so no computer stays attached. It is the PlayStation sibling of <a href="https://hudsonbrendon.github.io/sc64-link/">SC64 Link</a>.</p>
   </div>
 </section>
 
@@ -329,7 +329,7 @@ pio run -e ps1link -t upload</code></pre></li>
     <li><b data-i="s7">Prepare your games.</b><small data-i="s7s">With the PicoStation's SD card in the computer, run the tool <a href="#games">below</a> on it once.</small></li>
     <li><b data-i="s8">Play.</b><small data-i="s8s">Turn the console on and open a game. Achievements shows it within seconds, and the first unlock brings the balloon.</small></li>
   </ol>
-  <p class="flag mid end" data-i="build_more">The details, and how to build every piece from source, are in the <a href="https://github.com/99retro/ps1-link#readme">repository's README</a>.</p>
+  <p class="flag mid end" data-i="build_more">The details, and how to build every piece from source, are in the <a href="https://github.com/hudsonbrendon/ps1-link#readme">repository's README</a>.</p>
 </section>
 
 <section class="panel" id="games">
@@ -369,7 +369,7 @@ python3 patch.py patch --marks "Game (USA).cue"      # paint a square per boot s
 <section class="panel" id="case">
   <h2 data-i="case_h">A case to print</h2>
   <div class="pad">
-    <p data-i="case_p">Three lids on one base, for the YD-ESP32-S3 board without pin headers: 32.7 by 69.1 by 10.5 mm. The lid slides in from the USB end and clicks shut; no screws, no supports. It is the <a href="https://github.com/99retro/sc64-link/tree/main/case">SC64 Link case</a>, which was printed and fitted, with a PlayStation face. These three lids are new and have not been printed yet.</p>
+    <p data-i="case_p">Three lids on one base, for the YD-ESP32-S3 board without pin headers: 32.7 by 69.1 by 10.5 mm. The lid slides in from the USB end and clicks shut; no screws, no supports. It is the <a href="https://github.com/hudsonbrendon/sc64-link/tree/main/case">SC64 Link case</a>, which was printed and fitted, with a PlayStation face. These three lids are new and have not been printed yet.</p>
     <figure class="wide"><img loading="lazy" src="case/render-all.webp" width="1200" height="800" data-i-alt="alt_case" alt="Three small cases side by side: a grey one with the logo and the name on a label, a light grey one with the pad's four buttons, a black one with the four symbols chained."></figure>
     <div class="shots three">
       <figure><img loading="lazy" src="case/render-card.webp" width="1200" height="900" alt=""><figcaption data-i="cap_case1">Memory card</figcaption></figure>
@@ -382,7 +382,7 @@ python3 patch.py patch --marks "Game (USA).cue"      # paint a square per boot s
       <a class="btn" href="case/lid-pad.stl" download data-i="case_b2">Lid: pad</a>
       <a class="btn" href="case/lid-mark.stl" download data-i="case_b3">Lid: chain</a>
     </div>
-    <p data-i="case_s">In one colour the base and a lid take about 40 minutes and 12 g of PLA, at 0.20 mm layers, the lid with the logo up. For the logo in colours, the pieces of each lid are in <a href="https://github.com/99retro/ps1-link/tree/main/docs/case/multicolour">multicolour</a>, one file per colour. The <a href="https://github.com/99retro/ps1-link/tree/main/case">repository</a> has how they are made, with Blender alone.</p>
+    <p data-i="case_s">In one colour the base and a lid take about 40 minutes and 12 g of PLA, at 0.20 mm layers, the lid with the logo up. For the logo in colours, the pieces of each lid are in <a href="https://github.com/hudsonbrendon/ps1-link/tree/main/docs/case/multicolour">multicolour</a>, one file per colour. The <a href="https://github.com/hudsonbrendon/ps1-link/tree/main/case">repository</a> has how they are made, with Blender alone.</p>
   </div>
 </section>
 
@@ -400,7 +400,7 @@ python3 patch.py patch --marks "Game (USA).cue"      # paint a square per boot s
     <li class="row"><b data-i="h5">The history says the agent did not answer</b><span class="v" data-i="h5v">[the game did not start]</span>
       <small data-i="h5s">The installer announced the game and then nothing came: the game did not open, or stopped at once. See the black logo screen above.</small></li>
     <li class="row"><b data-i="h6">A game misbehaves or freezes</b><span class="v" data-i="h6v">[unpatch]</span>
-      <small data-i="h6s"><code>python3 patch.py unpatch</code> on it gives back the original, and the game then runs without PS1 Link. <code>python3 patch.py patch --bare</code> keeps the installer and leaves the agent out: that tells whether the changed image or the agent is to blame. Please <a href="https://github.com/99retro/ps1-link/issues">tell us</a> which game and what the history said.</small></li>
+      <small data-i="h6s"><code>python3 patch.py unpatch</code> on it gives back the original, and the game then runs without PS1 Link. <code>python3 patch.py patch --bare</code> keeps the installer and leaves the agent out: that tells whether the changed image or the agent is to blame. Please <a href="https://github.com/hudsonbrendon/ps1-link/issues">tell us</a> which game and what the history said.</small></li>
     <li class="row"><b data-i="h7">See the balloon without an unlock</b><span class="v" data-i="h7v">[a test call]</span>
       <small data-i="h7s">With a prepared game running, open <code>http://ps1link.local/api/live/popup?title=Hello</code> in a browser.</small></li>
     <li class="row"><b data-i="h8">The Link is not on the network after a restart</b><span class="v" data-i="h8v">[wait a few minutes]</span>
@@ -435,7 +435,7 @@ python3 patch.py patch --marks "Game (USA).cue"      # paint a square per boot s
       <small data-i="l7s">Tried on a PSXMemCard Gen2 with test cards, the card in use included, with the console on. It is new all the same: use Download card to keep a copy before you change one that matters.</small></li>
     <li class="row"><b data-i="l6">Wi-Fi</b><span class="v" data-i="l6v">[2.4 GHz only]</span></li>
     <li class="row"><b data-i="l8">Translations</b><span class="v" data-i="l8v">[six unreviewed]</span>
-      <small data-i="l8s">English and Portuguese are the author's. The other six languages were made by machine and no native speaker has read them. If a sentence is wrong, <a href="https://github.com/99retro/ps1-link/issues">tell us</a>, or fix its line in the repository.</small></li>
+      <small data-i="l8s">English and Portuguese are the author's. The other six languages were made by machine and no native speaker has read them. If a sentence is wrong, <a href="https://github.com/hudsonbrendon/ps1-link/issues">tell us</a>, or fix its line in the repository.</small></li>
   </ul>
 </section>
 
@@ -444,14 +444,14 @@ python3 patch.py patch --marks "Game (USA).cue"      # paint a square per boot s
 <footer class="panel">
   <h2 data-i="foot_h">Links and credits</h2>
   <ul class="list">
-    <li><a class="row" href="https://github.com/99retro/ps1-link"><b data-i="f1">Repository</b><span class="v">[99retro/ps1-link]</span></a></li>
-    <li><a class="row" href="https://github.com/99retro/ps1-link/releases"><b data-i="f8">Releases</b><span class="v" data-i="f8v">[each version, with its files and what changed]</span></a></li>
+    <li><a class="row" href="https://github.com/hudsonbrendon/ps1-link"><b data-i="f1">Repository</b><span class="v">[hudsonbrendon/ps1-link]</span></a></li>
+    <li><a class="row" href="https://github.com/hudsonbrendon/ps1-link/releases"><b data-i="f8">Releases</b><span class="v" data-i="f8v">[each version, with its files and what changed]</span></a></li>
     <li><a class="row" href="https://github.com/sd2psXtd/firmware"><b>sd2psXtd</b><span class="v">[sd2psXtd/firmware]</span></a></li>
     <li><a class="row" href="https://github.com/paulocode/picostation"><b>PicoStation</b><span class="v">[paulocode/picostation]</span></a></li>
     <li><a class="row" href="https://retroachievements.org"><b>RetroAchievements</b><span class="v">[retroachievements.org]</span></a></li>
     <li><a class="row" href="https://github.com/RetroAchievements/rcheevos"><b>rcheevos</b><span class="v">[RetroAchievements/rcheevos]</span></a></li>
     <li><a class="row" href="https://github.com/spicyjpeg/ps1-bare-metal"><b>ps1-bare-metal</b><span class="v">[spicyjpeg/ps1-bare-metal]</span></a></li>
-    <li><a class="row" href="https://99retro.github.io/sc64-link/"><b>SC64 Link</b><span class="v" data-i="f7v">[the Nintendo 64 sibling]</span></a></li>
+    <li><a class="row" href="https://hudsonbrendon.github.io/sc64-link/"><b>SC64 Link</b><span class="v" data-i="f7v">[the Nintendo 64 sibling]</span></a></li>
   </ul>
   <div class="pad rule">
     <p data-i="foot_p1">The card firmware handed out here is sd2psXtd, by the sd2psXtd team, with the relay added; it is under the GPL-3.0 and its sources are the patch in this repository on top of theirs.</p>
@@ -461,7 +461,7 @@ python3 patch.py patch --marks "Game (USA).cue"      # paint a square per boot s
 
 <nav class="bar" aria-label="Actions">
   <a class="btn" href="#build" data-i="bar_build"><i class="x" aria-hidden="true">&#10005;</i>Build one</a>
-  <a class="btn" href="https://github.com/99retro/ps1-link" data-i="bar_git"><i class="s" aria-hidden="true">&#9633;</i>GitHub</a>
+  <a class="btn" href="https://github.com/hudsonbrendon/ps1-link" data-i="bar_git"><i class="s" aria-hidden="true">&#9633;</i>GitHub</a>
   <a class="btn" href="#top" data-i="bar_top"><i class="o" aria-hidden="true">&#9675;</i>Top</a>
 </nav>
 

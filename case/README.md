@@ -8,7 +8,7 @@ the front of the lid carry a tooth that drops into a notch in each rail. To open
 towards the USB end. With the two cables plugged in it cannot slide out. No screws, no supports.
 
 The board, every clearance, the rails and the latch are those of the
-[SC64 Link case](https://github.com/99retro/sc64-link/tree/main/case), which was printed and fitted
+[SC64 Link case](https://github.com/hudsonbrendon/sc64-link/tree/main/case), which was printed and fitted
 on a Bambu Lab A1 in PLA (0.4 mm nozzle, 0.20 mm layers). What is new here is the face of the lid,
 and **these three lids have not been printed yet**: they pass a slicer with no warning, and that is
 all that is known.
@@ -22,7 +22,7 @@ all that is known.
 ![From above](../docs/case/render-top.webp)
 
 The files are in [`docs/case/`](../docs/case/), which the
-[project page](https://99retro.github.io/ps1-link/#case) hands out.
+[project page](https://hudsonbrendon.github.io/ps1-link/#case) hands out.
 
 - **One colour:** `base.stl` and one lid, the lid with the logo up. About 40 minutes and 12 g. For
   a logo in a second colour without a multi-colour printer, print the lid alone and change filament

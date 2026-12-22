@@ -23,7 +23,7 @@ addition to [sd2psXtd](https://github.com/sd2psXtd/firmware) 1.5.2, kept here as
 
 ## Ready-made files
 
-`docs/card/` (and the [project page](https://99retro.github.io/ps1-link/#card)) has one UF2 per board:
+`docs/card/` (and the [project page](https://hudsonbrendon.github.io/ps1-link/#card)) has one UF2 per board:
 
 | File | Boards | Status |
 |---|---|---|
