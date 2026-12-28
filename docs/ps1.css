@@ -1,0 +1,14 @@
+/* PS1 Link: one colour of the pad for each chapter of the film */
+:root { --bg: #f4f5fa; --ink: #14161f; --soft: #50566b; --line: #d0d4e2; --card: #e8eaf3; --accent: #3a47c4; --press: #2c379f; --link: #3a47c4; --night: #07080f; --glow-1: #2c3494; --glow-2: #151a4d; }
+[data-theme='dark'], html[data-scene='night'] .header { --bg: #0f1120; --ink: #f1f3fb; --soft: #afb5cd; --line: #2b3048; --card: #1b1f35; --link: #97a4ff; --accent: #4d5be0; --press: #3f4cc8; }
+[data-band='hero'] { --l: #e9ebf8; --d: #0f1120; }
+[data-band='link'] { --l: #bff0df; --d: #0c4a3a; }
+[data-band='tv'] { --l: #c0d5ff; --d: #17306e; }
+[data-band='web'] { --l: #ffffff; --d: #0b0d18; }
+[data-band='home'] { --l: #0f1124; --d: #0f1124; }
+[data-band='case'] { --l: #ffcbe8; --d: #5a1d46; }
+.btn i.t { color: #1db287; } .btn i.o { color: #ff5a5f; } .btn i.x { color: #6fa8ff; } .btn i.s { color: #ff7ad9; }
+
+/* the TV: the balloon is 208 of the picture's 320 pixels wide, and the console paints it from the top */
+.game { position: absolute; inset: 0; background: url(img/px/tv-scene.png) center / cover; image-rendering: pixelated; }
+.osd { position: absolute; left: 17.5%; top: 7%; width: 65%; image-rendering: pixelated; clip-path: inset(0 0 calc(100% - 100% * clamp(0, (var(--f, 0) - 152) / 7, 1)) 0); }

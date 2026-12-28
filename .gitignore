@@ -5,3 +5,4 @@ __pycache__/
 firmware/lib/rcheevos/
 firmware/src/ui.h
 card/src/
+docs/film/

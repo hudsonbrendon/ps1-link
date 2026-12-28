@@ -19,10 +19,12 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: "22"
-      - name: The art and the two pages' shared stylesheet are what tools/pixel_art.py draws
+      - name: The art, and the sprites of the Link's page, are what tools/pixel_art.py draws
         run: python3 tools/pixel_art.py --check
       - name: Every text of the page is in every language
         run: python3 tools/check_lang.py && git diff --exit-code docs/lang/en.json
+      - name: The script of the page parses
+        run: node --check --input-type=module < docs/site.js
       - name: Every text of the Link's page is in every language
         run: python3 tools/check_ui_lang.py
       - name: The memory card format, as the save manager handles it

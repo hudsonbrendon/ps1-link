@@ -5,9 +5,8 @@ Link's page, the pad's four buttons and the logo. Python alone, no image library
     python3 tools/pixel_art.py            writes docs/img/px/*.png, sprites.css, docs/icon.png and docs/brand/logo-mark.png
     python3 tools/pixel_art.py --check    fails if what is on disk is not what this draws
 
-sprites.css holds the small ones as data: URLs in custom properties; the same block is pasted in
-docs/index.html and firmware/web/index.html between /*<sprites>*/ and /*</sprites>*/, and --check
-also holds the two pages to the same kit (their CSS between /*<kit>*/ and /*</kit>*/).
+sprites.css holds the small ones as data: URLs in custom properties; the same block is pasted in the
+Link's page, firmware/web/index.html, between /*<sprites>*/ and /*</sprites>*/.
 """
 import base64, os, struct, sys, zlib
 
@@ -378,14 +377,11 @@ if __name__ == "__main__":
         else:
             os.makedirs(OUT, exist_ok=True)
             open(path, "wb").write(data)
-    if "--check" in sys.argv:                                  # the two pages wear the same sprites and the same kit
-        cut = lambda text, name: text[text.index("/*<%s>*/" % name):text.index("/*</%s>*/" % name)]
-        site = open(os.path.join(ROOT, "docs", "index.html"), encoding="utf-8").read()
+    if "--check" in sys.argv:                                  # the Link's page wears the same sprites
+        cut = lambda text: text[text.index("/*<sprites>*/"):text.index("/*</sprites>*/")]
         link = open(os.path.join(ROOT, "firmware", "web", "index.html"), encoding="utf-8").read()
-        sprites = cut(made["sprites.css"].decode(), "sprites")
-        stale += [where + ": sprites" for where, page in (("docs/index.html", site), ("firmware/web/index.html", link)) if cut(page, "sprites") != sprites]
-        if cut(site, "kit") != cut(link, "kit"):
-            stale.append("the kit of docs/index.html and of firmware/web/index.html differ")
+        if cut(link) != cut(made["sprites.css"].decode()):
+            stale.append("firmware/web/index.html: sprites")
     if stale:
         sys.exit("not what tools/pixel_art.py draws: " + ", ".join(stale))
     print(len(made), "files,", sum(map(len, made.values())), "bytes")
